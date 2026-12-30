@@ -33,10 +33,10 @@
 \ProcessOptions\relax
 
 % Set font size and paper type
-\LoadClass[letterpaper,\mainfontsize]{article}
+\LoadClass[a4paper,\mainfontsize]{article}
 
 % Set document margins
-\usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry}
+\usepackage[textwidth=7in,hcentering,top=0.8in,bottom=0.8in]{geometry}
 
 % Set font face
 \usepackage{fontspec}
